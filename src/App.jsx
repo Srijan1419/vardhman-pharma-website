@@ -13,6 +13,9 @@ import "./styles.css";
 export default function App() {
   return (
     <>
+      <div className="concept-banner" role="note">
+        Unpaid design concept with sample data. Not an official site.
+      </div>
       <Header />
       <main>
         <Hero />

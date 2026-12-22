@@ -1,20 +1,18 @@
-// Sourced from Vardhman Pharma's real logo, a real sale bill, and their
-// promotional company-list sheet (all supplied 2026-08-20). Fields still
-// marked isSample:true have no confirmed source yet.
+// Design concept with SAMPLE data. Nothing below is a real licence, tax number, contact detail
+// or business figure. Company names are plain text only and imply no affiliation.
 
 export const business = {
   name: "Vardhman Pharma",
   legalName: "Vardhman Pharma",
   tagline: "Bcoz Every Dose Matters...",
   strapline: "Deals in fast moving ethical items",
-  proprietor: { value: "Dhairya Bharilya", isSample: false },
+  proprietor: { value: "Sample Owner", isSample: true },
   establishedYear: "2025",
   establishedMonth: "February",
   city: "Jabalpur, Madhya Pradesh",
 };
 
-// Real roster, transcribed from Vardhman Pharma's own promotional
-// company-list sheet — not placeholders.
+// Sample list of pharmaceutical company names, shown as plain text. No affiliation is implied.
 export const brands = [
   "Abbott", "Ajanta", "Alembic", "Alkem", "Apex", "Aristo", "Bayer",
   "Blue Cross", "Boehringer", "Cadilla", "Centaur",
@@ -31,11 +29,11 @@ export const brands = [
 const companyCount = String(brands.length);
 
 export const stats = [
-  { label: "Established", value: "2025", sub: "Jabalpur, MP" },
-  { label: "Active retailers", value: "50+", sub: "ordering regularly", live: true },
-  { label: "Retailer network", value: "100+", sub: "across the district" },
-  { label: "Companies carried", value: companyCount, sub: "verified roster" },
-  { label: "SKUs in stock", value: "1,600+", sub: "across categories" },
+  { label: "Established", value: "20XX", sub: "sample figure" },
+  { label: "Active retailers", value: "00+", sub: "sample figure", live: true },
+  { label: "Retailer network", value: "000+", sub: "sample figure" },
+  { label: "Companies listed", value: companyCount, sub: "sample list" },
+  { label: "SKUs in stock", value: "0,000+", sub: "sample figure" },
 ];
 
 export const stockCategories = [
@@ -46,7 +44,7 @@ export const stockCategories = [
     icon: "layers",
   },
   {
-    num: "1,600+ SKUs",
+    num: "Sample range",
     title: "Broad availability",
     body: "From fast-moving essentials to slower items other distributors don't bother carrying — depth of stock is a large part of why retailers stay.",
     icon: "package",
@@ -60,16 +58,16 @@ export const stockCategories = [
 ];
 
 export const credentials = [
-  { label: "Drug Licence No. (20B / 21B)", value: "20B-21B/6458-6459/47/2024", isSample: false },
-  { label: "GSTIN", value: "23FYZPB2347K1Z0", isSample: false },
-  { label: "Registered address", value: "Office No. 30, 1st Floor, Medicine Complex (Rupali Complex), Napier Town, Jabalpur", isSample: false },
+  { label: "Drug Licence No. (20B / 21B)", value: "SAMPLE-0000-0000", isSample: true },
+  { label: "GSTIN", value: "00AAAAA0000A0Z0", isSample: true },
+  { label: "Registered address", value: "Sample Street, Sample Complex, Sample City", isSample: true },
 ];
 
 export const contact = {
-  phone: { value: "0761-4031305", isSample: false },
-  whatsapp: { value: "+91 79991 14860", isSample: false },
-  email: { value: "vardhman.pharmajbp@gmail.com", isSample: false },
-  addressLine: { value: "Office No. 30, 1st Floor, Medicine Complex (Rupali Complex), Napier Town", isSample: false },
+  phone: { value: "0000-000000", isSample: true },
+  whatsapp: { value: "+00 00000 00000", isSample: true },
+  email: { value: "sample@example.com", isSample: true },
+  addressLine: { value: "Sample Street, Sample Complex", isSample: true },
   city: "Jabalpur, Madhya Pradesh",
-  pin: { value: "482002", isSample: false },
+  pin: { value: "000000", isSample: true },
 };
