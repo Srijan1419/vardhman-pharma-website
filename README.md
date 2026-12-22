@@ -25,8 +25,8 @@ npm run preview  # serve the built site
 - Works: all sections, responsive layout, the sample-data labels.
 - Not included: no backend, no forms that send anything, no tests, and no real content. The sample contact links are not clickable.
 
-## What I did
-I designed and built the front end. Claude Code assisted with the code; I reviewed it. Real business details that were in an earlier version were replaced with sample values on 2026-12-22 because I do not have the owner's permission to publish them.
+## What changed in this cleanup
+Real business details that were in an earlier version were replaced with sample values, and manufacturer logos were replaced with plain text names, because there is no permission from the business owner to publish them.
 
 ## Note on git history
 Earlier commits in this repository still contain the original business details and manufacturer logos. Replacing them in the current files does not remove them from history.
