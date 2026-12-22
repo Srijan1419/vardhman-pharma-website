@@ -1,5 +1,4 @@
 import Reveal from "./Reveal";
-import CopyButton from "./CopyButton";
 import { credentials } from "../data/content";
 
 export default function Credentials() {
@@ -10,8 +9,8 @@ export default function Credentials() {
           <h2>Licences &amp; credentials</h2>
         </div>
         <p className="cred-note">
-          Filed with the applicable licensing and tax authorities — figures
-          below are shown as a matter of record.
+          Sample values only. This is a design concept, so no real licence,
+          tax or address details are shown.
         </p>
         <div className="cred-grid">
           {credentials.map((c, i) => (
@@ -24,8 +23,8 @@ export default function Credentials() {
               <div className="m-label mono">{c.label}</div>
               <div className="m-value mono">
                 {c.value}
-                {c.isSample && <span className="placeholder-tag">unconfirmed</span>}
-                {!c.isSample && <CopyButton value={c.value} label={c.label} />}
+                {c.isSample && <span className="placeholder-tag">sample</span>}
+                
               </div>
             </Reveal>
           ))}

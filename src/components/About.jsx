@@ -19,11 +19,9 @@ export default function About() {
               need from one place, instead of chasing multiple suppliers.
             </p>
             <p>
-              Since starting operations, we've built a base of retailer
-              relationships on a simple principle: pick up the phone,
-              deliver on time, and stand behind what we supply. That's grown
-              the business to a network of <strong>100+ retailers</strong>,
-              with roughly half ordering on a regular, ongoing basis.
+              This page is an unpaid design concept. The text and figures
+              here are sample content written to show the layout, not claims
+              about a real business.
             </p>
             <p>
               We're currently expanding our systems — from how stock is
@@ -48,7 +46,7 @@ export default function About() {
               <dt className="mono">Companies stocked</dt>
               <dd>{brands.length}</dd>
               <dt className="mono">SKU range</dt>
-              <dd>1,600+ across therapeutic categories</dd>
+              <dd>Sample range</dd>
             </dl>
           </Reveal>
         </div>

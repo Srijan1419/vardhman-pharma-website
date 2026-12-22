@@ -1,6 +1,5 @@
 import Reveal from "./Reveal";
 import Icon from "./Icon";
-import CopyButton from "./CopyButton";
 import { contact } from "../data/content";
 
 const digits = (s) => s.replace(/[^\d+]/g, "");
@@ -10,7 +9,7 @@ function Line({ label, field, href, icon }) {
     <div className="contact-line">
       <span>{label}</span>
       <span className="contact-value">
-        {href ? (
+        {href && !field.isSample ? (
           <a className="contact-link" href={href}>
             {icon && <Icon name={icon} size={15} />}
             {field.value}
@@ -19,7 +18,6 @@ function Line({ label, field, href, icon }) {
           field.value
         )}
         {field.isSample && <span className="placeholder-tag">sample</span>}
-        {!field.isSample && <CopyButton value={field.value} label={label} />}
       </span>
     </div>
   );

@@ -549,3 +549,11 @@ section { padding: 84px 0; }
 /* ---------- FOOTER ---------- */
 footer { background: var(--deep); color: rgba(255, 255, 255, 0.6); padding: 32px 0; font-size: 14px; }
 footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+.concept-banner {
+  background: #fff3cd;
+  color: #4a3b00;
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+}
