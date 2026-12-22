@@ -1,5 +1,4 @@
 import Reveal from "./Reveal";
-import logo from "../assets/logo-transparent.png";
 import { brands } from "../data/content";
 
 export default function Hero() {
@@ -28,7 +27,10 @@ export default function Hero() {
 
         <Reveal className="hero-visual" direction="right" delay={200}>
           <div className="hero-glow" aria-hidden="true" />
-          <img className="hero-logo" src={logo} alt="Vardhman Pharma — Bcoz Every Dose Matters" />
+          <div className="hero-wordmark" role="img" aria-label="Vardhman Pharma (text wordmark, design concept)">
+            <span className="hero-wordmark-name">Vardhman Pharma</span>
+            <span className="hero-wordmark-sub">Design concept</span>
+          </div>
         </Reveal>
       </div>
     </section>
